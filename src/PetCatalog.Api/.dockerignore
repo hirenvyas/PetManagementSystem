@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.git/
+*.user
+*.suo
+*.mdf
+*.log
+Dockerfile*
+**/.DS_Store
