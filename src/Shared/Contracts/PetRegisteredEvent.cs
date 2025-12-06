@@ -1,4 +1,4 @@
-namespace PetCatalog.Api.Contracts;
+namespace Shared.Contracts;
 
 public record PetRegisteredEvent(Guid CorrelationId,
     Guid PetId,
@@ -8,3 +8,4 @@ public record PetRegisteredEvent(Guid CorrelationId,
     bool IsAdopted,
     string? ImageUrl,
     DateTime OccurredAt);
+

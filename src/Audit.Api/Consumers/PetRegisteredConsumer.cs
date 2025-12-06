@@ -1,5 +1,6 @@
-using Audit.Api.Contracts;
+
 using MassTransit;
+using Shared.Contracts;
 
 namespace Audit.Api.Consumers;
 
