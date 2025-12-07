@@ -51,8 +51,9 @@ public class PetService:IPetService
                 Type = typeof(PetRegisteredEvent).AssemblyQualifiedName ?? nameof(PetRegisteredEvent),
                 Payload = JsonSerializer.Serialize(ptEvent),
                 Headers = null,
-                OccurredAt = ptEvent.OccurredAt
-            };
+                OccurredAt = ptEvent.OccurredAt,
+                Service = "PetCatalog.Api"
+            };  
             _db.OutboxMessages.Add(outbox);
             
             await _db.SaveChangesAsync(ct);

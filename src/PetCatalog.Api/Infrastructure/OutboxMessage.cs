@@ -37,4 +37,6 @@ public class OutboxMessage
     /// Optional: number of attempts made to publish this message
     /// </summary>
     public int Attempts { get; set; } = 0;
+    
+    public string Service { get; set; }
 }
